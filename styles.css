@@ -1,0 +1,104 @@
+/* css styles */
+
+/* ---------- Hero banner ---------- */
+.hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 3rem 2rem;
+  color: #ffffff;
+  /* Dark overlay keeps the text readable; the solid colour shows until you add images/hero.jpg */
+  background:
+    linear-gradient(rgba(8, 28, 44, 0.35), rgba(8, 28, 44, 0.75)),
+    url("images/sergey-pesterev-6KCnl-EgbiU-unsplash.jpg") center / cover no-repeat,
+    #12324a;
+}
+
+.hero-text {
+  max-width: 760px;
+}
+
+.hero-text h1 {
+  color: #ffffff;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.hero-text p {
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.5;
+}
+
+.hero-credit {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.75rem;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+/* ---------- Page body ---------- */
+.landing {
+  max-width: 1100px;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.section-title {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #0e2a3f;
+}
+
+/* Feature block */
+.feature {
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.feature img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Cards */
+.tile {
+  padding: 1.5rem;
+  border: 1px solid #dde3e8;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(14, 42, 63, 0.12);
+}
+
+.tile img {
+  height: 72px;
+  margin-bottom: 0.75rem;
+}
+
+.tile h3 a {
+  text-decoration: none;
+}
+
+/* Values */
+.values h3 {
+  font-size: 1.15rem;
+  color: #0e2a3f;
+}
+
+.landing {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+
+  border-radius: 12px;
+  padding: 3rem 2rem 4rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}

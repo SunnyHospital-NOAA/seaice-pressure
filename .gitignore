@@ -1,0 +1,40 @@
+# Quarto
+/.quarto/
+/_site/
+*_files/
+*.quarto_ipynb
+/.luarc.json
+# Keep _freeze/ committed if you use `freeze: auto` (lets CI skip re-running code).
+# Uncomment the next line only if you DON'T want frozen results in git:
+# /_freeze/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+.httr-oauth
+
+# Data and large files (keep raw data out of git)
+data/raw/
+*.nc
+*.tif
+*.tiff
+*.zarr/
+
+# Secrets
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

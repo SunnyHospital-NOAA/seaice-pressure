@@ -1,0 +1,93 @@
+---
+pagetitle: "Sea Ice Pressure"
+page-layout: custom
+---
+
+::: {.hero}
+::: {.hero-text}
+# Sea Ice Pressure
+
+Data, models and research for assessing sea ice pressure hazard
+:::
+
+::: {.hero-credit}
+Photo by Sergey Pesterev on Unsplash (replace it with sat data)
+:::
+:::
+
+::: {.container .landing}
+
+## Welcome {.section-title}
+
+Sea ice pressure builds when drifting ice is pushed together by wind and ocean currents. It can ridge ice, trap or damage vessels, and, when ice is driven onshore, damage coastlines and affect the communities that depend on them. This site brings together resources for assessing that hazard: satellite-derived data products, models, and the research efforts behind them.
+
+::: {.grid .feature}
+::: {.g-col-12 .g-col-md-6}
+![](images/sergey-pesterev-6KCnl-EgbiU-unsplash.jpg){fig-alt="Preview of the pressure explorer"}
+:::
+
+::: {.g-col-12 .g-col-md-6 .feature-text}
+### Pressure explorer
+
+Describe your flagship tool or dashboard in a sentence or two.
+
+[Open the explorer →](explorer.qmd){.btn .btn-primary}
+:::
+:::
+
+## Explore {.section-title}
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .tile}
+[![](images/icon-data.svg){fig-alt="Data icon"}](data.qmd)
+
+### [Data](data.qmd)
+
+Inventory of satellite, in situ and model data for assessing sea ice deformation and pressure
+:::
+
+
+::: {.g-col-12 .g-col-md-4 .tile}
+[[]{fig-alt="Time series icon"}](timeseries.qmd)
+
+### [Models?](models.qmd)
+
+Regional trends through the season.
+:::
+
+::: {.g-col-12 .g-col-md-4 .tile}
+[![](images/icon-maps.svg){fig-alt="Maps icon"}](maps.qmd)
+
+### [Maps](maps.qmd)
+
+Daily pressure and convergence maps.
+:::
+
+
+
+:::
+
+## Our approach {.section-title}
+
+::: {.grid .values}
+::: {.g-col-12 .g-col-md-4}
+### Open data
+
+Every product links back to its source data and PolarWatch STAC metadata.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Modeling effort
+
+Code and processing steps are documented and reproducible.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Knowledge and insights for decision making
+
+Built for people who need to make decisions.
+:::
+:::
+
+:::

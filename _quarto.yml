@@ -1,0 +1,35 @@
+project:
+  type: website
+
+website:
+  title: "Sea Ice Pressure"
+  site-url: https://SunnyHospital-NOAA.github.com//seaice-pressure  
+
+  navbar:
+    background: "#0e2a3f"
+    foreground: "#ffffff"
+    left:
+      - href: about.qmd
+        text: About
+      - href: data.qmd
+        text: Data
+      - href: models.qmd
+        text: Models
+      - href: posts.qmd
+        text: Posts
+    right:
+      - icon: github
+        href: https://github.com/SunnyHospital-NOAA/seaice-pressure   
+        aria-label: GitHub
+  page-footer:
+    background: "#0e2a3f"
+    left: "Sea Ice Pressure · "
+    right:
+      - icon: github
+        href: https://github.com/SunnyHospital-NOAA/seaice-pressure   
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
